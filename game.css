@@ -1,0 +1,63 @@
+*  {
+    margin: 0;
+    padding: 0;
+}
+.main {
+    width: 100%;
+}
+.navbar {
+    background-color: black;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(0, 0, 0);
+    font-size: 15px;
+    display: flex;
+    padding: 10px 30px;
+}
+
+.background {
+    width: 100%;
+}
+.background img {
+    background-size: cover;
+    width: 100%;
+}
+
+.img {
+    width: 50%;
+    height: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+.menu ul {
+    width: 600px;
+    height: 70px;
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul li{
+    color: rgb(254, 251, 251);
+    list-style: none;
+    margin-left: 70px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 100px;
+}
+
+.icon {
+    width: 100px;
+    height: 100px;
+    margin-left: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid red;
+}
